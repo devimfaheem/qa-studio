@@ -1,0 +1,8 @@
+.env
+__pycache__/
+node_modules/
+frontend/dist/
+.data/
+*.sql
+.claude/
+.DS_Store

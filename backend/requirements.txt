@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy>=2.0
+pymysql
+cryptography
+pydantic-settings
+httpx
+browser-use==0.13.14   # 1.x dropped history replay + action steps; see CLAUDE.md replay-first
+playwright             # only to install Chromium in the image (browser-use finds it there)
+anthropic              # Claude models with the user's API key
+openai                 # GPT and OpenAI-compatible models
+openpyxl==3.1.5        # Excel export (milestone 6)
